@@ -10,7 +10,7 @@ Version:	0.2.3
 Release:	21
 License:	LGPLv2+
 Group:		System/Libraries
-Url:		https://trac.openstreetmap.ch/trac/memphis/
+Url:		https://github.com/jiuka/memphis/
 Source0:	http://wenner.ch/files/public/mirror/memphis/%{name}-%{version}.tar.gz
 BuildRequires:	autoconf
 BuildRequires:	automake
